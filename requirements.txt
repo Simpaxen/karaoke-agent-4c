@@ -1,6 +1,6 @@
 python-dotenv
 streamlit
-openai
-# Lägg till nedanstående senare om ni väljer att göra ljudanalys
+google-genai
+# Lägg till nedanstående senare om ni väljer att göra ljudanalys:
 # librosa
 # numpy
