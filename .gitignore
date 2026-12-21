@@ -1,3 +1,20 @@
+# Miljövariabler (VIKTIGT: ladda aldrig upp riktiga API-nycklar)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS-filer
+.DS_Store
+Thumbs.db
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "genre": "Rock",
+    "pitch": "medium",
+    "difficulty": 2
+  },
+  {
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "genre": "Rock",
+    "pitch": "high",
+    "difficulty": 5
+  },
+  {
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "genre": "Pop",
+    "pitch": "high",
+    "difficulty": 4
+  }
+]
