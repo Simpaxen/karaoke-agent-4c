@@ -14,6 +14,8 @@ venv/
 .DS_Store
 Thumbs.db
 
+# Test API
+test_api.py
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
